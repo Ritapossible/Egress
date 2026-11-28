@@ -1,5 +1,5 @@
 {
- "captured": "2026-11-28T12:35:00.277750+00:00",
+ "captured": "2026-11-28T19:47:52.434140+00:00",
  "counts": {
   "crypto": 562,
   "metal": 2,
@@ -1151,7 +1151,7 @@
    "type": "crypto"
   },
   "CUDISUSDT": {
-   "band": "0.02",
+   "band": "0.1",
    "base": "CUDIS",
    "launch_ms": "1792746162490",
    "min_order_usdt": "1",
