@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-01T05:55:00.517004+00:00",
+ "captured": "2026-12-01T07:00:00.330864+00:00",
  "counts": {
   "crypto": 562,
   "metal": 2,
-  "stock": 3090
+  "stock": 3093
  },
  "symbols": {
   "0GUSDT": {
@@ -4438,6 +4438,22 @@
    "status": "online",
    "type": "stock"
   },
+  "RANTDUSDT": {
+   "band": "0.1",
+   "base": "rANTD",
+   "launch_ms": "1795763263479",
+   "min_order_usdt": "20",
+   "status": "online",
+   "type": "stock"
+  },
+  "RANTOUSDT": {
+   "band": "0.1",
+   "base": "rANTO",
+   "launch_ms": "1795763263435",
+   "min_order_usdt": "20",
+   "status": "online",
+   "type": "stock"
+  },
   "RANTUSDT": {
    "band": "0.1",
    "base": "rANT",
@@ -4771,6 +4787,14 @@
    "base": "rARR",
    "launch_ms": "1792136153016",
    "min_order_usdt": "20",
+   "status": "online",
+   "type": "stock"
+  },
+  "RARTYUSDT": {
+   "band": "0.1",
+   "base": "rARTY",
+   "launch_ms": "1795763263385",
+   "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
   },
