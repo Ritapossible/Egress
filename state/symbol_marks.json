@@ -1,7 +1,7 @@
 {
  "feed_flags": {
   "RNVDAUSDT": {
-   "ratio": 1.336,
+   "ratio": 1.335,
    "reason": "candle volume is 1.3x the ticker's 24h turnover"
   },
   "RPBRUSDT": {
@@ -13,11 +13,11 @@
    "reason": "candle volume is 1.4x the ticker's 24h turnover"
   },
   "RTSLAUSDT": {
-   "ratio": 1.524,
+   "ratio": 1.523,
    "reason": "candle volume is 1.5x the ticker's 24h turnover"
   }
  },
- "generated": "2026-12-01T07:06:38+00:00",
+ "generated": "2026-12-01T07:24:05+00:00",
  "keep": {
   "minimum": 12,
   "observations": 96
