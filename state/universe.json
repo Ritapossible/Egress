@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-02T02:55:00.529656+00:00",
+ "captured": "2026-12-02T04:00:00.379908+00:00",
  "counts": {
   "crypto": 562,
   "metal": 2,
@@ -3139,7 +3139,7 @@
    "base": "rAAOX",
    "launch_ms": "1789636517204",
    "min_order_usdt": "10",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RAAPDUSDT": {
