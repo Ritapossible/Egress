@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-02T07:15:00.361110+00:00",
+ "captured": "2026-12-03T06:46:50.116805+00:00",
  "counts": {
   "crypto": 562,
   "metal": 2,
@@ -3137,9 +3137,9 @@
   "RAAOXUSDT": {
    "band": "0.1",
    "base": "rAAOX",
-   "launch_ms": "1789636517204",
+   "launch_ms": "1796222895839",
    "min_order_usdt": "10",
-   "status": "limit_open",
+   "status": "online",
    "type": "stock"
   },
   "RAAPDUSDT": {
@@ -4945,9 +4945,9 @@
   "RASTXUSDT": {
    "band": "0.1",
    "base": "rASTX",
-   "launch_ms": "1791540316381",
+   "launch_ms": "1796222893009",
    "min_order_usdt": "20",
-   "status": "limit_open",
+   "status": "online",
    "type": "stock"
   },
   "RASUSDT": {
@@ -5114,6 +5114,14 @@
    "band": "0.1",
    "base": "rAURA",
    "launch_ms": "1793191864441",
+   "min_order_usdt": "20",
+   "status": "online",
+   "type": "stock"
+  },
+  "RAUREUSDT": {
+   "band": "0.1",
+   "base": "rAURE",
+   "launch_ms": "1791179257685",
    "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
@@ -24330,14 +24338,6 @@
    "band": "0.1",
    "base": "rTEAM",
    "launch_ms": "1780655351540",
-   "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RTECHUSDT": {
-   "band": "0.1",
-   "base": "rTECH",
-   "launch_ms": "1792464920134",
    "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
