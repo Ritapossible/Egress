@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-03T10:00:00.731610+00:00",
+ "captured": "2026-12-03T11:05:00.436757+00:00",
  "counts": {
   "crypto": 562,
   "metal": 2,
-  "stock": 3093
+  "stock": 3092
  },
  "symbols": {
   "0GUSDT": {
@@ -6338,14 +6338,6 @@
    "band": "0.1",
    "base": "rBNO",
    "launch_ms": "1780655982472",
-   "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RBNTUSDT": {
-   "band": "0.1",
-   "base": "rBNT",
-   "launch_ms": "1788765719306",
    "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
