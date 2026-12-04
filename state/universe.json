@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-04T09:50:00.373707+00:00",
+ "captured": "2026-12-04T10:55:00.334678+00:00",
  "counts": {
-  "crypto": 562,
+  "crypto": 561,
   "metal": 2,
   "stock": 3092
  },
@@ -1108,14 +1108,6 @@
    "launch_ms": "1751616900000",
    "min_order_usdt": "1",
    "status": "online",
-   "type": "crypto"
-  },
-  "CROUSDT": {
-   "band": "0.02",
-   "base": "CRO",
-   "launch_ms": "1638338700000",
-   "min_order_usdt": "1",
-   "status": "limit_open",
    "type": "crypto"
   },
   "CRVUSDT": {
