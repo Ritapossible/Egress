@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-05T00:55:00.892196+00:00",
+ "captured": "2026-12-05T02:00:00.736945+00:00",
  "counts": {
   "crypto": 561,
   "metal": 2,
@@ -22643,7 +22643,7 @@
    "base": "rSITM",
    "launch_ms": "1780582172635",
    "min_order_usdt": "10",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RSJMUSDT": {
