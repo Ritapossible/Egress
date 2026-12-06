@@ -1,9 +1,5 @@
 {
  "feed_flags": {
-  "ETHUSDT": {
-   "ratio": 0.797,
-   "reason": "candle volume is 0.8x the ticker's 24h turnover"
-  },
   "RAAPLUSDT": {
    "ratio": 3.465,
    "reason": "candle volume is 3.5x the ticker's 24h turnover"
@@ -13,7 +9,7 @@
    "reason": "candle volume is 1.6x the ticker's 24h turnover"
   },
   "RNVDAUSDT": {
-   "ratio": 1.58,
+   "ratio": 1.576,
    "reason": "candle volume is 1.6x the ticker's 24h turnover"
   },
   "RPBRUSDT": {
@@ -25,11 +21,11 @@
    "reason": "candle volume is 1.8x the ticker's 24h turnover"
   },
   "RTSLAUSDT": {
-   "ratio": 1.518,
+   "ratio": 1.517,
    "reason": "candle volume is 1.5x the ticker's 24h turnover"
   }
  },
- "generated": "2026-12-06T12:22:50+00:00",
+ "generated": "2026-12-06T12:37:01+00:00",
  "keep": {
   "minimum": 12,
   "observations": 96
