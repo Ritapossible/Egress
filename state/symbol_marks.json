@@ -9,8 +9,8 @@
    "reason": "candle volume is 4.1x the ticker's 24h turnover"
   },
   "RNVDAUSDT": {
-   "ratio": 3.489,
-   "reason": "candle volume is 3.5x the ticker's 24h turnover"
+   "ratio": 3.436,
+   "reason": "candle volume is 3.4x the ticker's 24h turnover"
   },
   "RPBRUSDT": {
    "ratio": 1.304,
@@ -21,11 +21,11 @@
    "reason": "candle volume is 1.8x the ticker's 24h turnover"
   },
   "RTSLAUSDT": {
-   "ratio": 3.905,
+   "ratio": 3.887,
    "reason": "candle volume is 3.9x the ticker's 24h turnover"
   }
  },
- "generated": "2026-12-06T01:43:47+00:00",
+ "generated": "2026-12-06T01:57:41+00:00",
  "keep": {
   "minimum": 12,
   "observations": 96
