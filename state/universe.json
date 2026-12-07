@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-07T00:30:00.460812+00:00",
+ "captured": "2026-12-07T01:35:00.501505+00:00",
  "counts": {
   "crypto": 561,
   "metal": 2,
@@ -23218,7 +23218,7 @@
    "band": "0.1",
    "base": "rSOXS",
    "launch_ms": "1784126241473",
-   "min_order_usdt": "20",
+   "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
   },
