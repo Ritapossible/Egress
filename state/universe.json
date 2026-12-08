@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-08T07:05:00.416918+00:00",
+ "captured": "2026-12-08T17:58:18.907989+00:00",
  "counts": {
   "crypto": 561,
   "metal": 2,
@@ -23089,9 +23089,9 @@
   "RSNXXUSDT": {
    "band": "0.1",
    "base": "rSNXX",
-   "launch_ms": "1781016888385",
+   "launch_ms": "1796740571146",
    "min_order_usdt": "10",
-   "status": "limit_open",
+   "status": "online",
    "type": "stock"
   },
   "RSNYUSDT": {
