@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-08T23:20:00.199469+00:00",
+ "captured": "2026-12-09T03:35:56.957963+00:00",
  "counts": {
   "crypto": 561,
   "metal": 2,
-  "stock": 3092
+  "stock": 3091
  },
  "symbols": {
   "0GUSDT": {
@@ -2954,14 +2954,6 @@
    "band": "0.02",
    "base": "preOPAI",
    "launch_ms": "1778853600000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "stock"
-  },
-  "PRESPCXUSDT": {
-   "band": "0.02",
-   "base": "preSPCX",
-   "launch_ms": "1779958800000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "stock"
@@ -7059,7 +7051,7 @@
    "base": "rCBRG",
    "launch_ms": "1791179250237",
    "min_order_usdt": "20",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RCBRLUSDT": {
