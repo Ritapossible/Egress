@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-09T09:00:01.406718+00:00",
+ "captured": "2026-12-09T20:22:44.315428+00:00",
  "counts": {
-  "crypto": 561,
+  "crypto": 562,
   "metal": 2,
   "stock": 3091
  },
@@ -7049,9 +7049,9 @@
   "RCBRGUSDT": {
    "band": "0.1",
    "base": "rCBRG",
-   "launch_ms": "1791179250237",
+   "launch_ms": "1796826651499",
    "min_order_usdt": "20",
-   "status": "limit_open",
+   "status": "online",
    "type": "stock"
   },
   "RCBRLUSDT": {
@@ -28274,6 +28274,14 @@
    "band": "0.02",
    "base": "STRK",
    "launch_ms": "1708434000000",
+   "min_order_usdt": "1",
+   "status": "online",
+   "type": "crypto"
+  },
+  "STRNUSDT": {
+   "band": "0.1",
+   "base": "STRN",
+   "launch_ms": "1796817600000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
