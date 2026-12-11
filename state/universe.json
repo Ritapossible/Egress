@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-10T19:20:00.334737+00:00",
+ "captured": "2026-12-11T09:03:09.232196+00:00",
  "counts": {
-  "crypto": 562,
+  "crypto": 561,
   "metal": 2,
   "stock": 3092
  },
@@ -76,14 +76,6 @@
    "launch_ms": "1740996000000",
    "min_order_usdt": "1",
    "status": "online",
-   "type": "crypto"
-  },
-  "ACEUSDT": {
-   "band": "0.02",
-   "base": "ACE",
-   "launch_ms": "1702880100000",
-   "min_order_usdt": "1",
-   "status": "limit_open",
    "type": "crypto"
   },
   "ACHUSDT": {
@@ -8859,7 +8851,7 @@
    "base": "rCYPH",
    "launch_ms": "1793191862839",
    "min_order_usdt": "20",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RCYRXUSDT": {
@@ -28785,7 +28777,7 @@
   "USDTVND": {
    "band": "0.02",
    "base": "USDT",
-   "launch_ms": "1787727600000",
+   "launch_ms": "1796975889408",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
