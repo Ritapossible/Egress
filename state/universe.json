@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-11T14:25:00.876888+00:00",
+ "captured": "2026-12-12T05:39:43.550753+00:00",
  "counts": {
   "crypto": 558,
   "metal": 2,
@@ -8825,9 +8825,9 @@
   "RCYPHUSDT": {
    "band": "0.1",
    "base": "rCYPH",
-   "launch_ms": "1793191862839",
+   "launch_ms": "1796999634212",
    "min_order_usdt": "20",
-   "status": "limit_open",
+   "status": "online",
    "type": "stock"
   },
   "RCYRXUSDT": {
@@ -12939,7 +12939,7 @@
    "base": "rHESAY",
    "launch_ms": "1791538395860",
    "min_order_usdt": "10",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RHESMUSDT": {
