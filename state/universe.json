@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-13T18:10:00.180252+00:00",
+ "captured": "2026-12-14T07:34:22.811991+00:00",
  "counts": {
   "crypto": 558,
   "metal": 2,
-  "stock": 3092
+  "stock": 3091
  },
  "symbols": {
   "0GUSDT": {
@@ -18947,14 +18947,6 @@
    "base": "rOGE",
    "launch_ms": "1792464957125",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "ROGNUSDT": {
-   "band": "0.1",
-   "base": "rOGN",
-   "launch_ms": "1792148795941",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
