@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-14T12:55:00.558809+00:00",
+ "captured": "2026-12-15T09:53:52.665607+00:00",
  "counts": {
-  "crypto": 558,
+  "crypto": 559,
   "metal": 2,
   "stock": 3091
  },
@@ -1604,6 +1604,14 @@
    "launch_ms": "1776092400000",
    "min_order_usdt": "1",
    "status": "online",
+   "type": "crypto"
+  },
+  "GENUSDT": {
+   "band": "200",
+   "base": "GEN",
+   "launch_ms": "1797336000000",
+   "min_order_usdt": "1",
+   "status": "listed",
    "type": "crypto"
   },
   "GHOUSDT": {
@@ -12937,9 +12945,9 @@
   "RHESAYUSDT": {
    "band": "0.1",
    "base": "rHESAY",
-   "launch_ms": "1791538395860",
+   "launch_ms": "1797260192860",
    "min_order_usdt": "10",
-   "status": "limit_open",
+   "status": "online",
    "type": "stock"
   },
   "RHESMUSDT": {
@@ -29167,7 +29175,7 @@
    "type": "crypto"
   },
   "ZKLUSDT": {
-   "band": "0.02",
+   "band": "0.9",
    "base": "ZKL",
    "launch_ms": "1721649600000",
    "min_order_usdt": "1",
