@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-15T12:00:01.341704+00:00",
+ "captured": "2026-12-15T13:05:00.420098+00:00",
  "counts": {
   "crypto": 559,
   "metal": 2,
@@ -1607,11 +1607,11 @@
    "type": "crypto"
   },
   "GENUSDT": {
-   "band": "200",
+   "band": "0.1",
    "base": "GEN",
    "launch_ms": "1797336000000",
    "min_order_usdt": "1",
-   "status": "listed",
+   "status": "online",
    "type": "crypto"
   },
   "GHOUSDT": {
