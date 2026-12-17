@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-17T07:55:00.360066+00:00",
+ "captured": "2026-12-17T09:00:00.585295+00:00",
  "counts": {
   "crypto": 559,
   "metal": 2,
-  "stock": 3091
+  "stock": 3096
  },
  "symbols": {
   "0GUSDT": {
@@ -6638,6 +6638,14 @@
    "status": "online",
    "type": "stock"
   },
+  "RBUGUSDT": {
+   "band": "0.1",
+   "base": "rBUG",
+   "launch_ms": "1797403863906",
+   "min_order_usdt": "10",
+   "status": "online",
+   "type": "stock"
+  },
   "RBULLUSDT": {
    "band": "0.1",
    "base": "rBULL",
@@ -12750,6 +12758,14 @@
    "status": "online",
    "type": "stock"
   },
+  "RHACKUSDT": {
+   "band": "0.1",
+   "base": "rHACK",
+   "launch_ms": "1797403863946",
+   "min_order_usdt": "10",
+   "status": "online",
+   "type": "stock"
+  },
   "RHALOUSDT": {
    "band": "0.1",
    "base": "rHALO",
@@ -13930,6 +13946,14 @@
    "band": "0.1",
    "base": "rIGV",
    "launch_ms": "1781016656256",
+   "min_order_usdt": "10",
+   "status": "online",
+   "type": "stock"
+  },
+  "RIHAKUSDT": {
+   "band": "0.1",
+   "base": "rIHAK",
+   "launch_ms": "1797403863985",
    "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
@@ -20942,6 +20966,14 @@
    "status": "online",
    "type": "stock"
   },
+  "RQTUMUSDT": {
+   "band": "0.1",
+   "base": "rQTUM",
+   "launch_ms": "1797403863857",
+   "min_order_usdt": "10",
+   "status": "online",
+   "type": "stock"
+  },
   "RQTWOUSDT": {
    "band": "0.1",
    "base": "rQTWO",
@@ -22867,6 +22899,14 @@
    "base": "rSMC",
    "launch_ms": "1793191863350",
    "min_order_usdt": "10",
+   "status": "online",
+   "type": "stock"
+  },
+  "RSMDSUSDT": {
+   "band": "0.1",
+   "base": "rSMDS",
+   "launch_ms": "1797403864026",
+   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
