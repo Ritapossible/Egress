@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-18T09:05:00.488033+00:00",
+ "captured": "2026-12-18T10:10:00.420251+00:00",
  "counts": {
-  "crypto": 559,
+  "crypto": 556,
   "metal": 2,
   "stock": 3096
  },
@@ -15,7 +15,7 @@
    "type": "crypto"
   },
   "10SETUSDT": {
-   "band": "0.1",
+   "band": "0.2",
    "base": "10SET",
    "launch_ms": "1773738000000",
    "min_order_usdt": "5",
@@ -1134,14 +1134,6 @@
    "status": "online",
    "type": "crypto"
   },
-  "CUDISUSDT": {
-   "band": "0.1",
-   "base": "CUDIS",
-   "launch_ms": "1792746162490",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
   "CUSDT": {
    "band": "0.02",
    "base": "C",
@@ -1930,14 +1922,6 @@
    "band": "0.02",
    "base": "IO",
    "launch_ms": "1718107200000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "IRUSDT": {
-   "band": "0.1",
-   "base": "IR",
-   "launch_ms": "1765972800000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
@@ -29210,14 +29194,6 @@
    "band": "0.02",
    "base": "ZKC",
    "launch_ms": "1757944800000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "ZKLUSDT": {
-   "band": "0.9",
-   "base": "ZKL",
-   "launch_ms": "1721649600000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
