@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-18T02:15:00.361352+00:00",
+ "captured": "2026-12-18T04:49:03.661077+00:00",
  "counts": {
   "crypto": 559,
   "metal": 2,
@@ -10631,7 +10631,7 @@
    "type": "stock"
   },
   "REWHUSDT": {
-   "band": "0.1",
+   "band": "0.2",
    "base": "rEWH",
    "launch_ms": "1793191865431",
    "min_order_usdt": "10",
