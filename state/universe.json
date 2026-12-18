@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-18T10:10:00.420251+00:00",
+ "captured": "2026-12-18T12:21:04.341211+00:00",
  "counts": {
   "crypto": 556,
   "metal": 2,
@@ -9079,7 +9079,7 @@
    "type": "stock"
   },
   "RDFENUSDT": {
-   "band": "0.1",
+   "band": "0.9",
    "base": "rDFEN",
    "launch_ms": "1793191865503",
    "min_order_usdt": "10",
@@ -17887,7 +17887,7 @@
    "type": "stock"
   },
   "RNAVNUSDT": {
-   "band": "0.1",
+   "band": "0.2",
    "base": "rNAVN",
    "launch_ms": "1792383585128",
    "min_order_usdt": "10",
