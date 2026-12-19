@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-19T01:00:00.325193+00:00",
+ "captured": "2026-12-19T02:05:00.325413+00:00",
  "counts": {
   "crypto": 556,
   "metal": 2,
@@ -12267,7 +12267,7 @@
    "base": "rGLTR",
    "launch_ms": "1792464916992",
    "min_order_usdt": "10",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RGLUEUSDT": {
