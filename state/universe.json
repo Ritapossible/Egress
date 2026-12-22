@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-22T05:40:00.424647+00:00",
+ "captured": "2026-12-22T13:46:42.738384+00:00",
  "counts": {
-  "crypto": 556,
+  "crypto": 557,
   "metal": 2,
   "stock": 3096
  },
@@ -28260,6 +28260,14 @@
    "launch_ms": "1743676200000",
    "min_order_usdt": "1",
    "status": "online",
+   "type": "crypto"
+  },
+  "STRATOUSDT": {
+   "band": "200",
+   "base": "STRATO",
+   "launch_ms": "1797948000000",
+   "min_order_usdt": "1",
+   "status": "listed",
    "type": "crypto"
   },
   "STRAXUSDT": {
