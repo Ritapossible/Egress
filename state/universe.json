@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-22T15:55:00.362779+00:00",
+ "captured": "2026-12-22T17:00:00.373588+00:00",
  "counts": {
   "crypto": 557,
   "metal": 2,
@@ -28263,7 +28263,7 @@
    "type": "crypto"
   },
   "STRATOUSDT": {
-   "band": "200",
+   "band": "0.1",
    "base": "STRATO",
    "launch_ms": "1797948000000",
    "min_order_usdt": "1",
