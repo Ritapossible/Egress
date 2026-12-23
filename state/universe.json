@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-23T01:00:01.195212+00:00",
+ "captured": "2026-12-23T02:05:00.502789+00:00",
  "counts": {
   "crypto": 557,
   "metal": 2,
@@ -14419,7 +14419,7 @@
    "base": "rIRE",
    "launch_ms": "1791540316622",
    "min_order_usdt": "10",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RIRMDUSDT": {
