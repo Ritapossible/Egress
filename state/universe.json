@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-23T02:05:00.502789+00:00",
+ "captured": "2026-12-23T03:10:00.460312+00:00",
  "counts": {
   "crypto": 557,
   "metal": 2,
@@ -2959,7 +2959,7 @@
    "type": "crypto"
   },
   "PSGUSDT": {
-   "band": "0.02",
+   "band": "0.1",
    "base": "PSG",
    "launch_ms": "1661162820000",
    "min_order_usdt": "1",
