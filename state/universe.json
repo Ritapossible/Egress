@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-24T06:40:00.926453+00:00",
+ "captured": "2026-12-24T13:35:13.858511+00:00",
  "counts": {
   "crypto": 557,
   "metal": 2,
-  "stock": 3096
+  "stock": 3095
  },
  "symbols": {
   "0GUSDT": {
@@ -5778,14 +5778,6 @@
    "band": "0.1",
    "base": "rBEN",
    "launch_ms": "1792464944201",
-   "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RBEPCUSDT": {
-   "band": "0.1",
-   "base": "rBEPC",
-   "launch_ms": "1788765717310",
    "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
@@ -28487,7 +28479,7 @@
    "type": "crypto"
   },
   "TOSHIUSDT": {
-   "band": "0.02",
+   "band": "0.1",
    "base": "TOSHI",
    "launch_ms": "1759226400000",
    "min_order_usdt": "1",
