@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-25T02:55:00.387803+00:00",
+ "captured": "2026-12-25T04:00:00.275141+00:00",
  "counts": {
   "crypto": 557,
   "metal": 2,
@@ -47,7 +47,7 @@
    "type": "crypto"
   },
   "A8USDT": {
-   "band": "0.02",
+   "band": "0.1",
    "base": "A8",
    "launch_ms": "1721210400000",
    "min_order_usdt": "1",
