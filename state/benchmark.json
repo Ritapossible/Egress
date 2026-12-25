@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-25T18:50:28+00:00",
+ "generated": "2026-12-25T23:15:35+00:00",
  "phases": {
   "holiday": {
    "crypto_median_bp": 15.9,
-   "snapshots": 310,
+   "snapshots": 321,
    "stock_median_bp": 15.8
   },
   "open": {
