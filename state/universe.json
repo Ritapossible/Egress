@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-25T09:45:00.510917+00:00",
+ "captured": "2026-12-25T13:26:13.379122+00:00",
  "counts": {
-  "crypto": 557,
+  "crypto": 553,
   "metal": 2,
   "stock": 3095
  },
@@ -2630,14 +2630,6 @@
    "status": "online",
    "type": "crypto"
   },
-  "NSUSDT": {
-   "band": "0.05",
-   "base": "NS",
-   "launch_ms": "1731582000000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
   "NXPCUSDT": {
    "band": "0.02",
    "base": "NXPC",
@@ -2846,26 +2838,10 @@
    "status": "online",
    "type": "crypto"
   },
-  "PLAIUSDT": {
-   "band": "0.1",
-   "base": "PLAI",
-   "launch_ms": "1762257600000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
   "PLUMEUSDT": {
    "band": "0.02",
    "base": "PLUME",
    "launch_ms": "1737450000000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "PNUTUSDT": {
-   "band": "0.02",
-   "base": "PNUT",
-   "launch_ms": "1730980800000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
@@ -28602,14 +28578,6 @@
    "band": "0.02",
    "base": "UAI",
    "launch_ms": "1762434000000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "UMXMUSDT": {
-   "band": "0.1",
-   "base": "UMXM",
-   "launch_ms": "1776945600000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
