@@ -1,6 +1,6 @@
 {
  "catalogs_answering": 3,
- "checked_at": "2026-12-23T11:23:07+00:00",
+ "checked_at": "2026-12-26T18:34:10+00:00",
  "endpoint": "https://datahub.noxiaohao.com/mcp",
  "equity_capable": [
   "cnbc"
@@ -52,7 +52,7 @@
   "blockbeats",
   "coinpost"
  ],
- "live_answering": 0,
+ "live_answering": 1,
  "results": [
   {
    "action": "sources",
@@ -64,7 +64,7 @@
   {
    "action": "latest",
    "answered": true,
-   "articles": 0,
+   "articles": 140,
    "feeds_reporting": 44,
    "kind": "live",
    "tool": "news_feed"
@@ -85,9 +85,8 @@
   },
   {
    "action": "price",
-   "answered": false,
+   "answered": true,
    "kind": "live",
-   "reason": "Error executing tool crypto_price: ConnectTimeout('')",
    "tool": "crypto_price"
   }
  ]

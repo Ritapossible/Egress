@@ -376,7 +376,7 @@ pre code{background:none;padding:0}
 <tr><td class='sym'>pre</td><td class='n'>189.9 bp</td><td class='n'>918.5 bp</td><td class='n'>12.9 bp</td><td class='n'>14.7x</td><td class='n'>2508</td></tr>
 <tr><td class='sym'>post</td><td class='n'>130.9 bp</td><td class='n'>365.6 bp</td><td class='n'>12.8 bp</td><td class='n'>10.2x</td><td class='n'>1649</td></tr>
 <tr><td class='sym'>overnight</td><td class='n'>122.7 bp</td><td class='n'>316.3 bp</td><td class='n'>12.8 bp</td><td class='n'>9.6x</td><td class='n'>4852</td></tr>
-<tr><td class='sym'>weekend</td><td class='n'>32.2 bp</td><td class='n'>40.5 bp</td><td class='n'>13.0 bp</td><td class='n'>2.5x</td><td class='n'>5857</td></tr>
+<tr><td class='sym'>weekend</td><td class='n'>32.2 bp</td><td class='n'>40.5 bp</td><td class='n'>13.0 bp</td><td class='n'>2.5x</td><td class='n'>5862</td></tr>
 <tr><td class='sym'>holiday</td><td class='n'>15.8 bp</td><td class='n'>14.0 bp</td><td class='n'>15.9 bp</td><td class='n'>1.0x</td><td class='n'>331</td></tr></tbody>
     </table>
     </div>
@@ -467,7 +467,7 @@ pre code{background:none;padding:0}
     is the honest state of it.</b> <a href="validation.html">The validation
     page</a> excludes 6 symbols &mdash; RNVDAUSDT, RTSLAUSDT, RAAPLUSDT, RMSFTUSDT, RSYKUSDT and RPBRUSDT &mdash;
     because <b>two of the venue's own volume feeds disagree about them</b>:
-    the candle volume runs a median 21.4&times; the 24h turnover the ticker reports for the same symbol, and <b>4,511.2&times; on RTSLAUSDT</b> &mdash; a reading so far outside the others that it is itself the evidence that one of the two feeds is unusable for that name. Which feed is right is not something this project can settle
+    the candle volume runs a median 17.0&times; the 24h turnover the ticker reports for the same symbol, and <b>3,683.4&times; on RTSLAUSDT</b> &mdash; a reading so far outside the others that it is itself the evidence that one of the two feeds is unusable for that name. Which feed is right is not something this project can settle
     from outside, and scoring a prediction against a number that may be wrong
     would be worse than not scoring it. So the overnight widening holds <b>as a
     quote</b>, across every name the crawl can see. It is not yet established
@@ -489,17 +489,17 @@ pre code{background:none;padding:0}
     different SDK, in a different process, with no credentials &mdash; and both
     are costed by the same code, so any gap is the book and not the
     arithmetic.</p>
-    <p class="say">Both clients asked for the same 25,000 USDT exit, 2026-12-23T11:23:52+00:00. <b>9 of 9 could be compared; 9 agree</b> within 0.5 bp.</p>
+    <p class="say">Both clients asked for the same 25,000 USDT exit, 2026-12-26T18:34:20+00:00. <b>7 of 9 could be compared; 7 agree</b> within 0.5 bp.</p>
 <div class="scroll"><table class="tbl"><thead><tr><th>Symbol</th><th>This site</th><th>Agent Hub</th><th>Gap</th><th>Verdict</th></tr></thead><tbody>
-<tr><td class="sym">RNVDAUSDT</td><td>11.84 bp</td><td>11.84 bp</td><td>0.00 bp</td><td>agree</td></tr>
-<tr><td class="sym">RTSLAUSDT</td><td>12.81 bp</td><td>12.81 bp</td><td>0.00 bp</td><td>agree</td></tr>
-<tr><td class="sym">RAAPLUSDT</td><td>11.46 bp</td><td>11.90 bp</td><td>0.44 bp</td><td>agree</td></tr>
-<tr><td class="sym">RMSFTUSDT</td><td>13.27 bp</td><td>13.27 bp</td><td>0.00 bp</td><td>agree</td></tr>
-<tr><td class="sym">RSYKUSDT</td><td>381.93 bp</td><td>381.93 bp</td><td>0.00 bp</td><td>agree</td></tr>
-<tr><td class="sym">RPBRUSDT</td><td>62.75 bp</td><td>62.75 bp</td><td>0.00 bp</td><td>agree</td></tr>
-<tr><td class="sym">BTCUSDT</td><td>10.25 bp</td><td>10.25 bp</td><td>0.00 bp</td><td>agree</td></tr>
+<tr><td class="sym">RNVDAUSDT</td><td>13.03 bp</td><td>13.03 bp</td><td>0.00 bp</td><td>agree</td></tr>
+<tr><td class="sym">RTSLAUSDT</td><td>20.11 bp</td><td>20.11 bp</td><td>0.00 bp</td><td>agree</td></tr>
+<tr><td class="sym">RAAPLUSDT</td><td>33.72 bp</td><td>33.72 bp</td><td>0.00 bp</td><td>agree</td></tr>
+<tr><td class="sym">RMSFTUSDT</td><td>13.05 bp</td><td>13.05 bp</td><td>0.00 bp</td><td>agree</td></tr>
+<tr><td class="sym">RSYKUSDT</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>unavailable &mdash; the Hub returned no two-sided book for RSYKUSDT</td></tr>
+<tr><td class="sym">RPBRUSDT</td><td>&ndash;</td><td>&ndash;</td><td>&ndash;</td><td>unavailable &mdash; the Hub returned no two-sided book for RPBRUSDT</td></tr>
+<tr><td class="sym">BTCUSDT</td><td>10.00 bp</td><td>10.00 bp</td><td>0.00 bp</td><td>agree</td></tr>
 <tr><td class="sym">ETHUSDT</td><td>10.03 bp</td><td>10.03 bp</td><td>0.00 bp</td><td>agree</td></tr>
-<tr><td class="sym">SOLUSDT</td><td>11.70 bp</td><td>11.70 bp</td><td>0.00 bp</td><td>agree</td></tr>
+<tr><td class="sym">SOLUSDT</td><td>10.83 bp</td><td>10.83 bp</td><td>0.00 bp</td><td>agree</td></tr>
 </tbody></table></div>
     <p class="note"><b>What agreement does and does not prove.</b> It does not
     prove the cost is right; both clients read the same exchange and would
@@ -539,8 +539,8 @@ pre code{background:none;padding:0}
       </div>
     </div>
     <div class="foot-bot">
-      <p class="prov"><i></i>Generated 2026-12-26 17:50 UTC from
-      18,891 recorded snapshots. Every figure on this site is read
+      <p class="prov"><i></i>Generated 2026-12-26 18:26 UTC from
+      18,896 recorded snapshots. Every figure on this site is read
       from that record at build time. None is typed, and none is cached longer
       than the crawl that produced it.</p>
       <div class="foot-legal">
