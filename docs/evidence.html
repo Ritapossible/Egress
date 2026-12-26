@@ -377,7 +377,7 @@ pre code{background:none;padding:0}
 <tr><td class='sym'>post</td><td class='n'>130.9 bp</td><td class='n'>365.6 bp</td><td class='n'>12.8 bp</td><td class='n'>10.2x</td><td class='n'>1649</td></tr>
 <tr><td class='sym'>overnight</td><td class='n'>122.7 bp</td><td class='n'>316.3 bp</td><td class='n'>12.8 bp</td><td class='n'>9.6x</td><td class='n'>4852</td></tr>
 <tr><td class='sym'>weekend</td><td class='n'>33.0 bp</td><td class='n'>40.5 bp</td><td class='n'>12.9 bp</td><td class='n'>2.6x</td><td class='n'>5687</td></tr>
-<tr><td class='sym'>holiday</td><td class='n'>15.8 bp</td><td class='n'>14.0 bp</td><td class='n'>15.9 bp</td><td class='n'>1.0x</td><td class='n'>321</td></tr></tbody>
+<tr><td class='sym'>holiday</td><td class='n'>15.8 bp</td><td class='n'>14.0 bp</td><td class='n'>15.9 bp</td><td class='n'>1.0x</td><td class='n'>329</td></tr></tbody>
     </table>
     </div>
 
@@ -463,16 +463,13 @@ pre code{background:none;padding:0}
     the half that works.</p>
 
     <h2 id="unvalidated">What is not validated yet</h2>
-    <p class="say"><b>We cannot validate the liquid names, and that
-    is the honest state of it.</b> <a href="validation.html">The validation
-    page</a> excludes 6 symbols &mdash; RNVDAUSDT, RTSLAUSDT, RAAPLUSDT, RMSFTUSDT, RSYKUSDT and RPBRUSDT &mdash;
-    because <b>two of the venue's own volume feeds disagree about them</b>:
-    the candle volume runs a median 4.4&times; the 24h turnover the ticker reports for the same symbol, and <b>1,011.6&times; on RMSFTUSDT</b> &mdash; a reading so far outside the others that it is itself the evidence that one of the two feeds is unusable for that name. Which feed is right is not something this project can settle
-    from outside, and scoring a prediction against a number that may be wrong
-    would be worse than not scoring it. So the overnight widening holds <b>as a
-    quote</b>, across every name the crawl can see. It is not yet established
-    <b>as a fill</b> on the names most people actually hold. Those are the
-    symbols where it matters most, and they are the ones still outstanding.</p>
+    <p class="say"><b>1 of the 6 tokenized
+    stocks checked are scored against their own prints:</b> RAAPLUSDT.
+    The other 5 &mdash; RNVDAUSDT, RTSLAUSDT, RMSFTUSDT, RSYKUSDT and RPBRUSDT &mdash; are excluded, because <b>two of the venue's own volume feeds disagree
+    about them</b>: the candle volume runs a median 4.9&times; the 24h turnover the ticker reports for the same symbol, and <b>981.7&times; on RMSFTUSDT</b> &mdash; a reading so far outside the others that it is itself the evidence that one of the two feeds is unusable for that name. Which feed is right is not something this
+    project can settle from outside, and scoring a prediction against a number
+    that may be wrong would be worse than not scoring it.
+    <a href="validation.html">The validation page</a> names every one.</p>
     <p class="note"><b>This gate moves.</b> It is re-measured on every
     build from the last twenty-four hours, and a name that passes it today can
     fail tomorrow: on 2026-09-28 it excluded six symbols in the morning and two
@@ -539,8 +536,8 @@ pre code{background:none;padding:0}
       </div>
     </div>
     <div class="foot-bot">
-      <p class="prov"><i></i>Generated 2026-12-25 23:06 UTC from
-      18,711 recorded snapshots. Every figure on this site is read
+      <p class="prov"><i></i>Generated 2026-12-25 23:46 UTC from
+      18,719 recorded snapshots. Every figure on this site is read
       from that record at build time. None is typed, and none is cached longer
       than the crawl that produced it.</p>
       <div class="foot-legal">
