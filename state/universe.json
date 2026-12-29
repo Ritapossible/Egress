@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-29T07:00:01.542194+00:00",
+ "captured": "2026-12-29T14:48:46.206456+00:00",
  "counts": {
   "crypto": 553,
   "metal": 2,
-  "stock": 3095
+  "stock": 3094
  },
  "symbols": {
   "0GUSDT": {
@@ -26459,14 +26459,6 @@
    "base": "rVREX",
    "launch_ms": "1791540315276",
    "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
-  "RVRNSUSDT": {
-   "band": "0.1",
-   "base": "rVRNS",
-   "launch_ms": "1792383641945",
-   "min_order_usdt": "10",
    "status": "online",
    "type": "stock"
   },
