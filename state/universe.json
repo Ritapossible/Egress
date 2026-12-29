@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-29T02:40:00.358879+00:00",
+ "captured": "2026-12-29T03:45:00.403715+00:00",
  "counts": {
   "crypto": 553,
   "metal": 2,
@@ -8142,9 +8142,9 @@
    "status": "online",
    "type": "stock"
   },
-  "RCPACUSDT": {
+  "RCPACYUSDT": {
    "band": "0.1",
-   "base": "rCPAC",
+   "base": "rCPACY",
    "launch_ms": "1790170555222",
    "min_order_usdt": "20",
    "status": "online",
