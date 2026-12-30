@@ -1,5 +1,5 @@
 {
- "captured": "2026-12-30T00:20:00.590491+00:00",
+ "captured": "2026-12-30T01:25:00.487616+00:00",
  "counts": {
   "crypto": 553,
   "metal": 2,
@@ -15851,7 +15851,7 @@
    "base": "rLGHL",
    "launch_ms": "1789045642523",
    "min_order_usdt": "15",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RLGIHUSDT": {
@@ -22723,7 +22723,7 @@
    "base": "rSLBT",
    "launch_ms": "1790170553972",
    "min_order_usdt": "20",
-   "status": "online",
+   "status": "limit_open",
    "type": "stock"
   },
   "RSLBUSDT": {
