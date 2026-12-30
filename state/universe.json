@@ -1,9 +1,9 @@
 {
- "captured": "2026-12-30T09:00:00.538505+00:00",
+ "captured": "2026-12-30T10:05:00.423455+00:00",
  "counts": {
   "crypto": 553,
   "metal": 2,
-  "stock": 3094
+  "stock": 3076
  },
  "symbols": {
   "0GUSDT": {
@@ -3654,14 +3654,6 @@
    "status": "online",
    "type": "stock"
   },
-  "RAGPUUSDT": {
-   "band": "0.1",
-   "base": "rAGPU",
-   "launch_ms": "1793191862798",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
   "RAGROUSDT": {
    "band": "0.1",
    "base": "rAGRO",
@@ -4171,14 +4163,6 @@
    "base": "rAMN",
    "launch_ms": "1790170601844",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RAMPGUSDT": {
-   "band": "0.1",
-   "base": "rAMPG",
-   "launch_ms": "1786965493547",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
@@ -6430,14 +6414,6 @@
    "status": "online",
    "type": "stock"
   },
-  "RBRUNUSDT": {
-   "band": "0.1",
-   "base": "rBRUN",
-   "launch_ms": "1790170662784",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
   "RBRUSDT": {
    "band": "0.1",
    "base": "rBR",
@@ -7174,14 +7150,6 @@
    "status": "online",
    "type": "stock"
   },
-  "RCDNLUSDT": {
-   "band": "0.1",
-   "base": "rCDNL",
-   "launch_ms": "1789982993098",
-   "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
   "RCDNSUSDT": {
    "band": "0.1",
    "base": "rCDNS",
@@ -7706,14 +7674,6 @@
    "band": "0.1",
    "base": "rCLVT",
    "launch_ms": "1790170600360",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
-  "RCLWUSDT": {
-   "band": "0.1",
-   "base": "rCLW",
-   "launch_ms": "1780322760000",
    "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
@@ -10342,14 +10302,6 @@
    "status": "online",
    "type": "stock"
   },
-  "REROCUSDT": {
-   "band": "0.1",
-   "base": "rEROC",
-   "launch_ms": "1787642902705",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
   "REROKUSDT": {
    "band": "0.1",
    "base": "rEROK",
@@ -10510,14 +10462,6 @@
    "status": "online",
    "type": "crypto"
   },
-  "REUUSDT": {
-   "band": "0.1",
-   "base": "rEU",
-   "launch_ms": "1791540316021",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
   "REUVUSDT": {
    "band": "0.1",
    "base": "rEUV",
@@ -10675,14 +10619,6 @@
    "base": "rEXLS",
    "launch_ms": "1792464966785",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "REXODUSDT": {
-   "band": "0.1",
-   "base": "rEXOD",
-   "launch_ms": "1780588407039",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
@@ -11654,14 +11590,6 @@
    "status": "online",
    "type": "stock"
   },
-  "RFTHUSDT": {
-   "band": "0.1",
-   "base": "rFTH",
-   "launch_ms": "1791540315806",
-   "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
   "RFTIUSDT": {
    "band": "0.1",
    "base": "rFTI",
@@ -11699,14 +11627,6 @@
    "base": "rFTV",
    "launch_ms": "1792464944388",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RFUBOUSDT": {
-   "band": "0.1",
-   "base": "rFUBO",
-   "launch_ms": "1790170601376",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
@@ -14030,14 +13950,6 @@
    "status": "online",
    "type": "stock"
   },
-  "RIMSRUSDT": {
-   "band": "0.1",
-   "base": "rIMSR",
-   "launch_ms": "1791540315964",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
   "RIMTXUSDT": {
    "band": "0.1",
    "base": "rIMTX",
@@ -15846,14 +15758,6 @@
    "status": "online",
    "type": "stock"
   },
-  "RLGHLUSDT": {
-   "band": "0.1",
-   "base": "rLGHL",
-   "launch_ms": "1789045642523",
-   "min_order_usdt": "15",
-   "status": "limit_open",
-   "type": "stock"
-  },
   "RLGIHUSDT": {
    "band": "0.1",
    "base": "rLGIH",
@@ -16293,14 +16197,6 @@
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
-  },
-  "RLTBRUSDT": {
-   "band": "0.1",
-   "base": "rLTBR",
-   "launch_ms": "1791540315981",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
   },
   "RLTCUSDT": {
    "band": "0.1",
@@ -19326,14 +19222,6 @@
    "status": "online",
    "type": "stock"
   },
-  "ROSSUSDT": {
-   "band": "0.1",
-   "base": "rOSS",
-   "launch_ms": "1781016561763",
-   "min_order_usdt": "20",
-   "status": "online",
-   "type": "stock"
-  },
   "ROSWUSDT": {
    "band": "0.1",
    "base": "rOSW",
@@ -19531,14 +19419,6 @@
    "base": "rPANW",
    "launch_ms": "1780383496105",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RPARAUSDT": {
-   "band": "0.1",
-   "base": "rPARA",
-   "launch_ms": "1795443663454",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
@@ -21067,14 +20947,6 @@
    "base": "rRBRK",
    "launch_ms": "1792464944039",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RRCATUSDT": {
-   "band": "0.1",
-   "base": "rRCAT",
-   "launch_ms": "1789117486654",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
@@ -23299,14 +23171,6 @@
    "base": "rSPIB",
    "launch_ms": "1792148810025",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RSPIRUSDT": {
-   "band": "0.1",
-   "base": "rSPIR",
-   "launch_ms": "1793191865775",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
@@ -25707,14 +25571,6 @@
    "base": "rURGN",
    "launch_ms": "1789983017911",
    "min_order_usdt": "10",
-   "status": "online",
-   "type": "stock"
-  },
-  "RURGUSDT": {
-   "band": "0.1",
-   "base": "rURG",
-   "launch_ms": "1791540316000",
-   "min_order_usdt": "20",
    "status": "online",
    "type": "stock"
   },
