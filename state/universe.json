@@ -1,7 +1,7 @@
 {
- "captured": "2026-12-31T09:00:02.057294+00:00",
+ "captured": "2026-12-31T10:05:00.290276+00:00",
  "counts": {
-  "crypto": 553,
+  "crypto": 550,
   "metal": 2,
   "stock": 3076
  },
@@ -11,14 +11,6 @@
    "base": "0G",
    "launch_ms": "1758535200000",
    "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "10SETUSDT": {
-   "band": "0.2",
-   "base": "10SET",
-   "launch_ms": "1773738000000",
-   "min_order_usdt": "5",
    "status": "online",
    "type": "crypto"
   },
@@ -42,14 +34,6 @@
    "band": "0.02",
    "base": "2Z",
    "launch_ms": "1759410000000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "A8USDT": {
-   "band": "0.1",
-   "base": "A8",
-   "launch_ms": "1721210400000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
@@ -154,14 +138,6 @@
    "band": "0.02",
    "base": "AIA",
    "launch_ms": "1758189600000",
-   "min_order_usdt": "1",
-   "status": "online",
-   "type": "crypto"
-  },
-  "AIAVUSDT": {
-   "band": "0.1",
-   "base": "AIAV",
-   "launch_ms": "1767348000000",
    "min_order_usdt": "1",
    "status": "online",
    "type": "crypto"
