@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T06:23:53+00:00",
+ "generated": "2026-12-31T07:03:10+00:00",
  "phases": {
   "holiday": {
    "crypto_median_bp": 15.9,
@@ -13,8 +13,8 @@
   },
   "overnight": {
    "crypto_median_bp": 12.9,
-   "snapshots": 5125,
-   "stock_median_bp": 283.9
+   "snapshots": 5133,
+   "stock_median_bp": 284.2
   },
   "post": {
    "crypto_median_bp": 12.9,
